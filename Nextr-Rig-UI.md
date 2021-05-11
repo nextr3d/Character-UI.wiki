@@ -75,6 +75,8 @@ Hat Shape
 
 > This feature is stable but lacks user friendly setup
 
+> This features differs from attributes. These settings are show directly next to the outfit piece
+
 You can expose modifiers to the UI but this feature is hard to set up because there is no user friendly or automated way.
 You will have to open the Console and use this command:
 
@@ -106,18 +108,21 @@ Check the template file if you are not sure how any of this works.
 # [WIP] Attributes
 
 
-> This feature is stable but lack user friendly setup
+> This feature has been tested but is not finished
 
-> This feature has not been tested
+You can add pretty much any attribute to the UI. Attributes can be synced which means that for example one slider in the UI changes multiple sliders in different materials.
 
-The UI supports custom attributes to be added to the UI which let's you control things from one place.
+Attributes can also be conditionally hidden or shown. 
 
-It supports syncing properties.
-
+- Show the attribute when only some specific bone is selected
+- Show the attribute when a value from a Data Path equals to the set value
 
 # TODO
 
 - [ ] Add UI for setting up settings
-- [ ] Add UI for setting up attributes
-- [ ] Test attributes 
+- [X] Add UI for setting up attributes
+- [ ] Finish attributes UI
+- [X] Test attributes 
+- [X] Support multiple UIs in one scene
+
 
