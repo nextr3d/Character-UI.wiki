@@ -17,9 +17,31 @@ These attributes can also be synced which basically means that attributes with t
 
 All of the things above are done by right clicking the desired control and either clicking **Add Attribute** or **Sync to Attribute**. You can later change this in the Debugger UI.
 
-Attributes can change their visibility in the UI either driven by a data path(which needs to be the complete data path! see [#4](https://github.com/nextr3d/Character-UI/issues/4) ) and matching to the set value ( usually 0 = False, 1 = True) or by a bone and checking if the bone is selected or not (useful for IK/FK toggles visible only when arm is selected).
 
-![attribute settings](https://i.imgur.com/1BFEHs4.png)
+## Visibility of attributes
+
+Attributes can change their visibility in the UI either driven by a data path which is than compared to the expression you can specify or by a bone and checking if the bone is selected or not (useful for IK/FK toggles visible only when arm is selected).
+
+### Data Path
+
+![UI Data Paths](https://imgur.com/CDaBeIB.png)
+
+This UI is very similar to the UI used to setup drivers. You must select the type ID-Block, than select the actuall ID-Block and in the Data Path input insert the Data Path which you get by right clikcing the property of which you want to get the property and click the *Copy Data Path*.
+
+The expression can be any valid python expression. In the picutre you can see `==2` this expression is going to result in the attribute being visible only when ``bpy.data.worlds["World"].node_tree.nodes["Background"].inputs[1].default_value`` equals to **2**. 
+
+Here are some possible expressions:
+ - `==True` - visible only when the value is *1* or *True*
+ - `>=0` - visible only when the value is greater or equal to 0
+ 
+
+ ### Bone
+
+ ![UI Bones](https://imgur.com/EyY5EDP.png) 
+
+ Alternative to Data Paths is visibility driven by bones. It's very usefull if you want some attributes hiden byt the users selection context for example show only IK/FK switch when you select hand. 
+ 
+ You just have to select the armature and than the bone and decide if the attribute should be visible when the bone is or is not selected.
 
 **Current limitation is that you can't move attributes between panels!**
 
