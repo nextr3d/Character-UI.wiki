@@ -66,4 +66,12 @@ Here are some possible expressions:
 
 **Current limitation is that you can't move attributes between panels!**
 
+# Links
 
+![Links Preview](https://imgur.com/4iP2lOI.png)
+
+The UI has a section called **Link** in which you can put buttons allowing the user to very easily navigate the the website of your choice. For example to your social media if the Character is shared publicly. To a wiki page regarding your character/it's features/etc. 
+
+![Link Section and Links](https://imgur.com/nYb7h86.png)
+
+The Debugger allows you to put an icon and text of your choice on the button which when pressed will open the *default* browser and navigate to the website you set. There are no checks if the website is valid and the behavior when it is not depends on the browser
