@@ -12,7 +12,7 @@ You will find the add-on in the Sidebar, if hidden press **N** in the 3D Viewpor
 ## Character UI Setup
 ![panel_setup](https://imgur.com/JFLIiKC.png)
 
-In this panel you define which object will be the to which the add-on binds the UI and stores all of the data on. 
+In this panel you define which object the add-on binds the UI to and stores all of the data on. 
 
 **Character UI Object** - is the object to which the UI gets bind to
 
