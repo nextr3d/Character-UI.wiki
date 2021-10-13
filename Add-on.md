@@ -10,7 +10,7 @@ You will find the add-on in the Sidebar, if hidden press **N** in the 3D Viewpor
 # Panels
 
 ## Character UI Setup
-![panel_setup](https://imgur.com/JFLIiKC.png)
+![panel_setup](https://imgur.com/6AJI5AR.png)
 
 In this panel you define which object the add-on binds the UI to and stores all of the data on. 
 
@@ -18,10 +18,11 @@ In this panel you define which object the add-on binds the UI to and stores all 
 
 ### Collections
 
-**Outfits Collection** - is a collection which contains other collection containing objects belonging to the outfits
+**Outfits** - is a collection which contains other collection containing objects belonging to the outfits
 
-**Hair Collection** - is a collection which holds objects or collections which contain objects for each hairstyle. Each object and collection as the immediate child will be threated as a separate hairstyle
+**Hair** - is a collection which holds objects or collections which contain objects for each hairstyle. Each object and collection as the immediate child will be threated as a separate hairstyle
 
+**Physics** - is a collection which holds objects or objects in nested collections which have the Cloth modifier on them and you want them to be visible in the UI. You should link any other objects here if they are alredy in some other collection.
 ### Objects
 
 **Body** -  is an object on which masks and shape keys can be automatically toggled based on visible outfit pieces
@@ -68,6 +69,13 @@ Some properties can also be linked and you do the same as adding but you instead
 
 Attributes and attribute groups can be deleted, named and you can also change their position
 
+## Character UI Physics
+
+![showcase_physics](https://imgur.com/61WvE1n.png)
+
+![detail](https://imgur.com/JSAYTaL.png)
+
+Here you can find all of the objects which have the cloth modifier on them and are located in the the physics collection you have selected in the main panel. You can select in which panel the settings for this object are going to be located. Setting to **None** will not display the object in the UI. 
 ## Character UI Miscellaneous
 
 ![misc_panel](https://imgur.com/QcCcZDQ.png)
