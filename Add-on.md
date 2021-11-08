@@ -69,6 +69,16 @@ Some properties can also be linked and you do the same as adding but you instead
 
 Attributes and attribute groups can be deleted, named and you can also change their position
 
+### Visibility
+
+Attributes and attribute groups can be hidden or based on your predefined criteria. You can setup this behavior using driver like UI. 
+
+![visibility](https://imgur.com/EFQdDzf.png)
+
+Expression can contain as many variables and it can be as complex as you want (there might be some blender internal limitations) and it gets evaluated when Blender detects a change. Before evaluation the variables are swapped with the values from the data paths referenced by the variables.
+
+In this case attribute is going to be only visible when the Camera is also visible. The same exact UI and functionality is provided for the attribute groups. Keep in mind if attribute group is hidden all of the attributes are hidden too inside said group!
+
 ## Character UI Physics
 
 ![showcase_physics](https://imgur.com/61WvE1n.png)
