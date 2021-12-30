@@ -1,3 +1,5 @@
+**This is a legacy version of the wiki for the legacy version of the UI. You really shouldn't be using the old version. But if you have no choice I'll keep the old wiki. Old version of the UI is kept in the [legacy branch](https://github.com/nextr3d/Character-UI/tree/legacy)**
+
 # Nextr Rig UI
 
 The script allows you to generate custom UI for you characters.
