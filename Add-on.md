@@ -85,7 +85,7 @@ In this case attribute is going to be only visible when the Camera is also visib
 
 ![detail](https://imgur.com/JSAYTaL.png)
 
-Here you can find all of the objects which have the cloth modifier on them and are located in the the physics collection you have selected in the main panel. You can select in which panel the settings for this object are going to be located. Setting to **None** will not display the object in the UI. 
+Here you can find all of the objects which have the cloth or soft body modifier on them and are located in the the physics collection you have selected in the main panel. You can select in which panel the settings for this object are going to be located. Setting to **None** will not display the object in the UI. 
 ## Character UI Miscellaneous
 
 ![misc_panel](https://imgur.com/QcCcZDQ.png)
